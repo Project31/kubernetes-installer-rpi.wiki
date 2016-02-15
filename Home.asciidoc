@@ -3,3 +3,7 @@ Welcome to the kubernetes-installer-rpi wiki!
 Some more info my 4 Pi setup used to test the installer
 
 image::https://raw.githubusercontent.com/wiki/Project31/kubernetes-installer-rpi/images/IMG_5239.JPG[IMG1]
+image::https://raw.githubusercontent.com/wiki/Project31/kubernetes-installer-rpi/images/IMG_5240.JPG[IMG2]
+image::https://raw.githubusercontent.com/wiki/Project31/kubernetes-installer-rpi/images/IMG_5241.JPG[IMG3]
+image::https://raw.githubusercontent.com/wiki/Project31/kubernetes-installer-rpi/images/IMG_5242.JPG[IMG4]
+image::https://raw.githubusercontent.com/wiki/Project31/kubernetes-installer-rpi/images/IMG_5243.JPG[IMG5]
